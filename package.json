@@ -8,9 +8,9 @@
     "watch": "yarn build && gulp watch"
   },
   "devDependencies": {
-    "gulp": "^4.0.0",
+    "gulp": "^5.0.1",
     "gulp-concat": "^2.6.1",
-    "gulp-less": "^4.0.1",
+    "gulp-less": "^5.0.0",
     "gulp-sourcemaps": "^2.6.4",
     "merge-stream": "^1.0.1"
   },
